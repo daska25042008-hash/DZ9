@@ -1,0 +1,15 @@
+/Users/daria/dz9/bin/Debug/net10.0/dz9
+/Users/daria/dz9/bin/Debug/net10.0/dz9.deps.json
+/Users/daria/dz9/bin/Debug/net10.0/dz9.runtimeconfig.json
+/Users/daria/dz9/bin/Debug/net10.0/dz9.dll
+/Users/daria/dz9/bin/Debug/net10.0/dz9.pdb
+/Users/daria/dz9/obj/Debug/net10.0/dz9.GeneratedMSBuildEditorConfig.editorconfig
+/Users/daria/dz9/obj/Debug/net10.0/dz9.AssemblyInfoInputs.cache
+/Users/daria/dz9/obj/Debug/net10.0/dz9.AssemblyInfo.cs
+/Users/daria/dz9/obj/Debug/net10.0/dz9.csproj.CoreCompileInputs.cache
+/Users/daria/dz9/obj/Debug/net10.0/dz9.sourcelink.json
+/Users/daria/dz9/obj/Debug/net10.0/dz9.dll
+/Users/daria/dz9/obj/Debug/net10.0/refint/dz9.dll
+/Users/daria/dz9/obj/Debug/net10.0/dz9.pdb
+/Users/daria/dz9/obj/Debug/net10.0/dz9.genruntimeconfig.cache
+/Users/daria/dz9/obj/Debug/net10.0/ref/dz9.dll
